@@ -2,12 +2,12 @@
 
 Installer downloads for NEXA POS, a small offline point-of-sale app for Windows.
 
-## Latest: v0.1.4
+## Latest: v0.1.5
 
-- File: `NEXA-POS-Setup-0.1.4.exe` (88 MB)
+- File: `NEXA-POS-Setup-0.1.5.exe` (88 MB)
 - Arabic user guide: `NEXA-POS-User-Guide-AR.pdf`
 - Windows 10 or 11, 64-bit
-- SHA-256 of the installer: `16efb7272b6d116444fcbb4d2a441bc58727a93c5d6e8026240ebc274b1d5ee6`
+- SHA-256 of the installer: `d842cf1af796fc3fa17a93c09e58d9d94f1c812961074a7c471fe61cc7b5e52f`
 - Download both from the Releases page of this repository.
 
 What it does: sells by piece or by weight (kg/gram), first-run setup for the shop and its items, item editing,
